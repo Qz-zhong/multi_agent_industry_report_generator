@@ -168,36 +168,6 @@ streamlit run streamlit_app.py
 
 ---
 
-## 上传至 GitHub
-
-```bash
-# 1. 进入项目目录
-cd multi_agent_report
-
-# 2. 初始化 Git 仓库
-git init
-
-# 3. 创建 .gitignore（不提交 .env 和 report.md）
-echo ".env" >> .gitignore
-echo "report.md" >> .gitignore
-
-# 4. 添加所有文件
-git add .
-
-# 5. 提交
-git commit -m "Initial commit: Multi-Agent Reporter v1.0"
-
-# 6. 添加远程仓库（替换为你的仓库地址）
-git remote add origin https://github.com/your-username/multi-agent-reporter.git
-
-# 7. 推送
-git branch -M main
-git push -u origin main
-```
-
-> ⚠️ **安全提醒**：`.env` 文件包含你的 API Key，请勿提交至 GitHub！项目已配置 `.gitignore`。
-
----
 
 ## 技术栈
 
